@@ -1,0 +1,327 @@
+body {
+    background: linear-gradient(rgb(159, 205, 218));
+    text-align: center;
+}
+
+.pilot-content {
+   padding: 20px;
+   line-height: 1.8;
+}
+
+ .pilot-content h2 {
+    color: darkblue;
+    margin-bottom: 12px;
+}
+
+.pilot-content p {
+    font-size: 17px;
+    text-align: center
+}
+
+.pilot-content li {
+margin-bottom: 8px;
+}
+
+nav a {
+    display: block;
+    text-align: left;
+    font-size: 20px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    color: black;
+   
+}
+
+#captian {
+    width: 450px;
+    height: 250px;
+    border-radius: 10px;
+    padding-top: 20px;
+}
+
+.hero {
+   text-align: center;
+}
+
+.hero img {
+    width: 400px;
+    height: 300px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.content-section {
+    text-align: center;
+}
+
+.content-section img {
+    width: 300px;
+    height: 300px;
+    border: 2px solid whitesmoke;
+    border-radius: 5px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0,);
+    text-align: center;
+    transition: 0.3s;
+}
+
+.card img {
+    width: 300px;
+    height: 300pxpx;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.card:hover {
+    transition: translatey(-5px);
+}
+
+.card-button {
+display: block;
+width: fit-content;
+background-color: #123b5d;
+color: white;
+padding: 10px 20px;
+text-decoration: none;
+border-radius: 6px;
+margin-top: 15px;
+margin: 15px auto 0;
+
+}
+
+@media (max-width: 600px){
+.cards-section {
+    grid-template-columns: 1fr;
+    padding: 15px;
+}
+}
+
+#cockpit-img {
+    width: 450px;
+    height: 250px;
+    border: 4px solid white;
+    border-radius: 20px;
+}
+#pilot  {
+    width: 350px;
+    height: 250px;
+    border-radius: 10px;
+    align-items: center;
+}
+
+
+#pilot-is-training {
+    width: 330px;
+    height: 330px;
+    border-radius: 30px;
+    border: 5px solid black;
+}
+
+.aircraft-parts {
+   
+    max-width: 350px;
+    padding: 15px;
+    margin: 20px auto;
+    border: 1px solid #b6adad;
+    border-radius: 10px;
+}
+table, h2, p {
+    text-align: center;
+}
+
+#wings {
+    width: 220px;
+    height: 120pxpx;
+    border: 2px solid whitesmoke;
+    border-radius: 6px;
+}
+
+#tail {
+    width: 190px;
+    height: 170px;
+    border: 2px solid whitesmoke;
+    border-radius: 6px;
+}
+
+#engine {
+    width: 200px;
+    height: 180px;
+    border: 2px solid whitesmoke;
+    border-radius: 6px;
+}
+ 
+nav a:hover {
+    color: white;
+}
+
+nav a {
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+p {
+    font-size: 20px;
+}
+
+dl {
+    font-size: 20px;
+}
+
+main {
+    text-align: left;
+}
+
+ol {
+    font-size: 20px;
+}
+
+footer {
+    font-size: 30px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+#airplane {
+    width: 400px;
+    height: 340px;
+    border: 4px solid white;
+    margin-bottom: 10px;
+}
+
+.aircraft-table {
+    width: 90%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.aircraft-table th {
+    background-color: #35567a;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border: 1px solid #cccccc;
+}
+
+.aircraft-table td {
+    padding: 14px;
+    border: 1px solid #cccccc;
+    color: #222222;
+}
+
+.aircraft-table tr:nth-child(even){
+    background-color: #eaf1f7;
+}
+
+.aircraft-table tr:hover {
+    background-color: #d1e5f5;
+}
+
+.table-pictures {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.table-pictures img {
+    width: 180px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.pilot-journey {
+    text-align: center;
+    padding: 30px 20px;
+}
+.journey-layout {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.journey-layout .card {
+    flex: 1 1 220px;
+    max-width: 300px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.site-footer {
+    background: #102b46;
+  color: white;
+  padding: 40px 20px 15px;
+  margin-top: 50px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1100px;
+    margin: auto;
+}
+.footer-about {
+max-width: 500px;
+}
+.footer-about p {
+    line-height: 1.8;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+}
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+.footer-links a:hover {
+    color: #65c7ff;
+}
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #52718d;
+    margin-top: 30px;
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.back-to-top {
+    background-color: blue;
+    text-align: center;
+    padding: 10px 15px;
+    display: inline-block;
+}
+.back-to-top a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.about, .contact {
+    padding: 25px;
+    margin: 20px 0;
+    background-color: #f0f4f8;
+    border-radius: 10px;
+}
